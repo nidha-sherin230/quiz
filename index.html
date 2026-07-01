@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mock Test Portal</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HOME PAGE ================= -->
+
+<div id="homePage">
+
+    <h1>📚 Mock Test Portal</h1>
+
+    <p class="subtitle">
+        Choose a section to begin your mock test.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+
+            <h2>📘 Section 1</h2>
+
+            <p>Questions 1 - 30</p>
+
+            <button onclick="startSection(1)">
+                Start Section 1
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>📗 Section 2</h2>
+
+            <p>Questions 31 - 55</p>
+
+            <button onclick="startSection(2)">
+                Start Section 2
+            </button>
+
+        </div>
+        <div class="card">
+
+    <h2>📙 Section 3</h2>
+
+    <p>Questions 56 - 75</p>
+
+    <button onclick="startSection(3)">
+        Start Section 3
+    </button>
+
+</div>
+
+        <div class="card">
+
+            <h2>📗 Section 4</h2>
+
+            <p>Questions 76 - 110</p>
+
+            <button onclick="startSection(4)">
+                Start Section 4
+            </button>
+
+        </div>
+          <div class="card">
+
+            <h2>📗 Section 5</h2>
+
+            <p>Questions 110 - 140</p>
+
+            <button onclick="startSection(5)">
+                Start Section 5
+            </button>
+
+        </div>
+          <div class="card">
+
+            <h2>📗 Section 6</h2>
+
+            <p>Questions 140 - 170</p>
+
+            <button onclick="startSection(6)">
+                Start Section 6
+            </button>
+
+        </div>
+        <div class="card">
+    <h2>📕 Section 7</h2>
+    <p>Questions 171 - 200</p>
+    <button onclick="startSection(7)">
+        Start Section 7
+    </button>
+</div>
+<div class="card">
+
+            <h2>📗 Section 8</h2>
+
+            <p>Questions 200 - 225</p>
+
+            <button onclick="startSection(8)">
+                Start Section 8
+            </button>
+
+        </div>
+          <div class="card">
+
+            <h2>📗 Section 9</h2>
+
+            <p>Questions 225 -245 </p>
+
+            <button onclick="startSection(9)">
+                Start Section 9
+            </button>
+
+        </div>
+        <div class="card">
+    <h2>📕 Section 10</h2>
+    <p>Questions 245 - 270</p>
+    <button onclick="startSection(10)">
+        Start Section 10
+    </button>
+</div>
+
+
+    </div>
+
+</div>
+
+<!-- ================= QUIZ PAGE ================= -->
+
+<div class="container hidden">
+
+    <h1>Mock Test</h1>
+
+    <div class="top-bar">
+
+        <div id="progressText">
+            Question 1 of 30
+        </div>
+
+        <div id="timer">
+            60:00
+        </div>
+
+    </div>
+
+    <div class="progress">
+
+        <div id="progressBar"></div>
+
+    </div>
+
+    <div class="quiz-box">
+
+        <h2 id="question">
+            Loading Question...
+        </h2>
+
+        <div id="answers" class="answers">
+
+        </div>
+
+    </div>
+
+    <div class="navigation">
+
+        <button id="prevBtn">
+            Previous
+        </button>
+
+        <button id="nextBtn">
+            Next
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= RESULT PAGE ================= -->
+
+<!--<div id="result" class="result hidden">
+
+    <h1>🎉 Quiz Completed!</h1>
+
+    <div id="scoreText"></div>
+
+    <div class="result-buttons">
+
+        <button onclick="getStudentInfo()">
+            📄 Download PDF
+        </button>
+
+        <button onclick="goHome()">
+            🏠 Back Home
+        </button>
+
+    </div>
+
+</div>--!>
+<div id="result" class="result hidden">
+
+    <h1>🎉 Quiz Completed!</h1>
+
+    <div id="scoreText"></div>
+
+    <!-- ✅ GRAPH -->
+    <div style="width:300px; margin:20px auto;">
+        <canvas id="resultChart"></canvas>
+    </div>
+
+    <!-- ✅ REVIEW -->
+    <div id="reviewBox"></div>
+
+    <div class="result-buttons">
+
+        <button onclick="getStudentInfo()">
+            📄 Download PDF
+        </button>
+
+        <button onclick="goHome()">
+            🏠 Back Home
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= LIBRARIES ================= -->
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<!-- ================= QUESTIONS ================= -->
+
+<script src="section1.js"></script>
+<script src="section2.js"></script>
+<script src="section3.js"></script>
+<script src="section4.js"></script>
+<script src="section5.js"></script>
+<script src="section6.js"></script>
+<script src="section7.js"></script>
+<script src="section8.js"></script>
+<script src="section9.js"></script>
+<script src="section10.js"></script>
+
+<!-- ================= MAIN SCRIPT ================= -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
